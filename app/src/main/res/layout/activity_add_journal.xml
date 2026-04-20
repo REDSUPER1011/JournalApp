@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_add_journal"
+    tools:context=".AddJournalActivity">
+
+    <!-- IMAGE (Camera placeholder) -->
+    <ImageView
+        android:id="@+id/post_imageView"
+        android:layout_width="0dp"
+        android:layout_height="180dp"
+        android:layout_margin="12dp"
+        android:src="@android:drawable/ic_menu_camera"
+        android:scaleType="center"
+        android:background="#22000000"
+        android:padding="40dp"
+
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- TITLE LABEL -->
+    <TextView
+        android:id="@+id/post_title_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Post Title"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_marginStart="16dp"
+        app:layout_constraintTop_toBottomOf="@id/post_imageView"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- DATE -->
+    <TextView
+        android:id="@+id/post_date_textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Post Date"
+        android:textSize="14sp"
+        android:textColor="#DDFFFFFF"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        app:layout_constraintTop_toBottomOf="@id/post_title_label"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <!-- TITLE INPUT -->
+    <EditText
+        android:id="@+id/post_title_et"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Enter title..."
+        android:textColor="@android:color/white"
+        android:textColorHint="#AAFFFFFF"
+        android:background="@drawable/input_outline"
+        android:padding="14dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        app:layout_constraintTop_toBottomOf="@id/post_date_textView"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- DESCRIPTION -->
+    <EditText
+        android:id="@+id/post_description_et"
+        android:layout_width="0dp"
+        android:layout_height="140dp"
+        android:hint="Thoughts..."
+        android:textColor="@android:color/white"
+        android:textColorHint="#AAFFFFFF"
+        android:background="@drawable/input_outline"
+        android:padding="14dp"
+        android:inputType="textMultiLine"
+        android:gravity="top"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        app:layout_constraintTop_toBottomOf="@id/post_title_et"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- PROGRESS -->
+    <ProgressBar
+        android:id="@+id/post_progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/post_description_et"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- SAVE BUTTON -->
+    <Button
+        android:id="@+id/post_save_journal_button"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:text="SAVE"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#6200EE"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toBottomOf="@id/post_progressBar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
